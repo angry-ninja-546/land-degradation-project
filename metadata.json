@@ -1,0 +1,5 @@
+{
+  "name": "LandGuard – Smart Land Degradation & Restoration Platform",
+  "description": "A premium B.Tech project platform for monitoring land health, suggesting restoration techniques, and educating on land degradation using AI and interactive analytics.",
+  "requestFramePermissions": ["geolocation"]
+}
